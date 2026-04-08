@@ -46,19 +46,21 @@ body {
   overflow: hidden;
   display: flex;
   flex-direction: column;
+  height: 100%;   /* 🔥 ensure equal height */
 }
-
 /* Fix media size (video + image same) */
 .card-img-top {
   height: 500px;
   width: 100%;
   object-fit: cover;
+  object-position: top;   /* 🔥 IMPORTANT: top part visible */
 }
 
 /* Video same size */
 video.card-img-top {
   height: 500px;
   object-fit: cover;
+  object-position: center;
 }
 
 /* Make text area equal */
@@ -182,4 +184,12 @@ footer {
 .service-box:hover {
   transform: translateY(-10px);
   box-shadow: 0 0 25px rgba(255, 193, 7, 0.4);
+}
+#portfolio.container {
+  max-width: 2400px; 
+ 
+}
+.special-img {
+  object-fit: contain !important;  /* full image kaanum */
+  background: #000000;               /* empty space nice aayi fill cheyyum */
 }
